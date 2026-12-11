@@ -2,6 +2,7 @@
 import { useAppSelector } from "@/redux/hook";
 import { FaLinkedin } from "react-icons/fa6";
 import { FaGithubSquare } from "react-icons/fa";
+import { FiAward } from "react-icons/fi";
 import '../app/styles/btn.css';
 import Image from "next/image";
 import * as dataEn from '../app/lib/languages/en.json';
@@ -57,6 +58,14 @@ const Presentation = () => {
 
           <motion.p
             variants={fadeUp}
+            className="pres-degree"
+          >
+            <FiAward aria-hidden="true" />
+            {data.profile.degree}
+          </motion.p>
+
+          <motion.p
+            variants={fadeUp}
             className="pres-bio text-themed"
             data-section="profile"
             data-value="presentation"
@@ -69,7 +78,7 @@ const Presentation = () => {
             className="flex flex-row mt-10 gap-4 flex-wrap justify-center md:justify-start"
           >
             <a
-              href="./img/CV_Gonzalez,Christian Desarrollador.pdf"
+              href="/img/CV_GONZALEZ,CHRISTIAN.pdf"
               download
               id="btn-cv"
               data-section="profile"

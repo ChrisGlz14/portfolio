@@ -10,11 +10,12 @@
 "profile": {
   "presentation-name" : "Hola! Mi nombre es",
   "role": "Desarrollador Full Stack & de Agentes de IA",
-  "presentation" : "Desarrollador de software en formación con experiencia en React, Next.js y Node.js, orientado al desarrollo full stack y con interés en la creación de agentes de IA.",
+  "degree": "Técnico Universitario en Tecnologías de la Información · Graduado",
+  "presentation" : "Técnico universitario graduado y desarrollador de software con experiencia en React, Next.js y Node.js, enfocado en el desarrollo full stack y de soluciones con inteligencia artificial.",
   "cvBtn" : "Descargar CV",
   "contactBtn" : "Contactame Por Mail Aquí!" ,
   "about-me-title" : "SOBRE MI",
-  "about-me" : "Desarrollador de software en formación, enfocado en el desarrollo de aplicaciones web con JavaScript, React y Next.js. Actualmente amplío mis conocimientos hacia el desarrollo full-stack, trabajando con Node.js y bases de datos SQL y NoSQL, Estudiante avanzado de la Tecnicatura en Tecnologías de la Información en la UTN, con finalización prevista en 2026. Me destaco por mi capacidad de aprendizaje continuo, adaptación y compromiso, con interés en integrarme a un equipo donde pueda aportar valor y seguir desarrollándome profesionalmente.",
+  "about-me" : "Técnico Universitario en Tecnologías de la Información graduado de la UTN y desarrollador de software enfocado en aplicaciones web con JavaScript, React y Next.js. Trabajo con Node.js y bases de datos SQL y NoSQL, y tengo experiencia en el desarrollo de soluciones con inteligencia artificial. Me destaco por mi aprendizaje continuo, adaptación y compromiso, con interés en aportar valor y seguir desarrollándome profesionalmente.",
   "stack-title":"MI STACK",
   "projects-title" : "PROYECTOS"
 
@@ -45,10 +46,10 @@
       },
       {
         "id": "utn-education",
-        "period": "Agosto 2023 – fines de 2026 (previsto)",
+        "period": "Agosto 2023 – 2026 · Graduado",
         "role": "Técnico Universitario en Tecnologías de la Información",
         "organization": "Universidad Tecnológica Nacional · Formación académica",
-        "description": "Formación en bases de datos, arquitectura de sistemas, desarrollo de software y seguridad informática, con énfasis en el análisis y la resolución de problemas tecnológicos.",
+        "description": "Graduado de la Tecnicatura Universitaria en Tecnologías de la Información, con formación en bases de datos, arquitectura de sistemas, desarrollo de software y seguridad informática.",
         "highlights": [],
         "technologies": ["Bases de datos", "Arquitectura de sistemas", "Desarrollo de software", "Seguridad informática"],
         "kind": "learning"

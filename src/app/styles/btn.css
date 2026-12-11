@@ -142,6 +142,27 @@
     border-left-color: #a855f7;
 }
 
+.pres-degree {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    max-width: 480px;
+    margin-top: 16px;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.55;
+}
+
+.pres-degree svg {
+    flex-shrink: 0;
+    margin-top: 3px;
+    color: #ea580c;
+    font-size: 1.1rem;
+}
+
+.dark .pres-degree svg { color: #fb923c; }
+
 @media (min-width: 768px) {
     .pres-bio { text-align: left; }
 }
