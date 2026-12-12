@@ -78,6 +78,13 @@
   },
   "projects": {
 
+     "project-title5": "MAPA VECINAL",
+     "project-description5": "Aplicación web con un mapa interactivo 3D para explorar el estado de calles, iluminación y residuos en Santa Fe y Santo Tomé. Incluye búsqueda por barrio o calle, filtros y reportes vecinales. Los puntajes del mapa son simulados.",
+     "tecnologies5": "Tecnologías y herramientas utilizadas:",
+     "tecnologiesIcon5": "FaReact,TbBrandNextjs,SiTypescript,SiMaplibre,SiSupabase",
+     "img-path5": "/img/mapa-vecinal.png",
+     "url5": "",
+
 
      "project-title1": "NIKE E-COMMERCE - EN DESARROLLO",
         "project-description1": "Realice esta pagina con el objetivo de simular un E-commerce, ademas de mejorar con respecto al diseño de interfaces y diseño, mientras mejoro en el uso de tailwind, next y react.",

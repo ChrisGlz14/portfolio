@@ -3,7 +3,7 @@ import { RiRocket2Line } from "react-icons/ri";
 import { VscGithub } from "react-icons/vsc";
 import { FaHtml5, FaCss3Alt, FaBootstrap, FaWordpress, FaLink, FaSass, FaFigma, FaJs, FaReact } from "react-icons/fa";
 import { TbBrandCSharp, TbBrandNextjs } from "react-icons/tb";
-import { SiMicrosoftsqlserver, SiAdobexd, SiTypescript, SiMysql, SiTailwindcss } from "react-icons/si";
+import { SiMicrosoftsqlserver, SiAdobexd, SiTypescript, SiMysql, SiTailwindcss, SiMaplibre, SiSupabase } from "react-icons/si";
 import { IoLogoJavascript } from "react-icons/io5";
 import Image from "next/image";
 import "../app/styles/best-projects.css";
@@ -46,6 +46,8 @@ const CardsProjects: React.FC<CardsProjectsProps> = ({
     TbBrandNextjs: <TbBrandNextjs />,
     TbBrandCSharp: <TbBrandCSharp />,
     SiMicrosoftsqlserver: <SiMicrosoftsqlserver />,
+    SiMaplibre: <SiMaplibre />,
+    SiSupabase: <SiSupabase />,
   };
 
   const projectImage = (
@@ -91,12 +93,12 @@ const CardsProjects: React.FC<CardsProjectsProps> = ({
             {title}
           </h3>
           <div className="card-action-icons flex gap-2">
-            <a href={github} target="_blank">
+            {github && <a href={github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <VscGithub className="text-3xl duration-200 hover:text-red-500" />
-            </a>
-            <a href={link} target="_blank">
+            </a>}
+            {link && <a href={link} target="_blank" rel="noopener noreferrer" aria-label={title}>
               <RiRocket2Line className="text-3xl duration-200 hover:text-blue-500" />
-            </a>
+            </a>}
           </div>
         </div>
 

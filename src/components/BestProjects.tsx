@@ -16,13 +16,10 @@ export const BestProjects = () => {
   } = language === "es" ? dataEs : dataEn;
 
 
-  const numberOfProjects = 4;
-  
+  // Los índices corresponden a las entradas de los archivos de idiomas.
+  const projectOrder = [5, 1, 2, 3, 4];
 
-  const projects = Array.from(
-    { length: numberOfProjects },
-    (_, index) => index +1
-  ).map((index) => {
+  const projects = projectOrder.map((index) => {
     const project = {
       title: data.projects[`project-title${index}`] || "",
       description: data.projects[`project-description${index}`] || "",
@@ -41,7 +38,7 @@ export const BestProjects = () => {
       {projects.map((project, index) => {
         return (
           <CardsProjects 
-            key={index}
+            key={projectOrder[index]}
             title={project.title}
             description={project.description}
             tecnologies={project.tecnologies}
